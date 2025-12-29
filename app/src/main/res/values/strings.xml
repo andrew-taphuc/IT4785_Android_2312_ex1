@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Quản lý File</string>
+    <string name="view_file">Xem File</string>
+    <string name="rename">Đổi tên</string>
+    <string name="delete">Xóa</string>
+    <string name="copy">Sao chép</string>
+    <string name="create_folder">Tạo thư mục mới</string>
+    <string name="create_file">Tạo file văn bản mới</string>
+    <string name="folder_name">Tên thư mục</string>
+    <string name="file_name">Tên file</string>
+    <string name="enter_name">Nhập tên</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Hủy</string>
+    <string name="confirm_delete">Xác nhận xóa</string>
+    <string name="delete_message">Bạn có chắc chắn muốn xóa?</string>
+    <string name="select_destination">Chọn thư mục đích</string>
+    <string name="parent_directory">Thư mục cha</string>
+    <string name="no_files">Không có file nào</string>
+    <string name="permission_required">Cần quyền truy cập bộ nhớ</string>
+</resources>
